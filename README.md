@@ -1,2 +1,2 @@
 # larriva-app
-SGA Instituconal
+SGA Institucional
